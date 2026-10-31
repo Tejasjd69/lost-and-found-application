@@ -1,0 +1,199 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  padding: 11px 20px;
+  font-size: 0.95rem;
+  line-height: 1;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn--sm {
+  padding: 7px 12px;
+  font-size: 0.82rem;
+}
+
+.btn--primary {
+  background-color: var(--color-green);
+  color: #fff;
+}
+.btn--primary:hover:not(:disabled) {
+  background-color: var(--color-green-dark);
+}
+
+.btn--lost {
+  background-color: var(--color-lost);
+  color: #fff;
+}
+.btn--lost:hover:not(:disabled) {
+  filter: brightness(0.92);
+}
+
+.btn--found {
+  background-color: var(--color-found);
+  color: #fff;
+}
+.btn--found:hover:not(:disabled) {
+  filter: brightness(0.92);
+}
+
+.btn--ghost {
+  background-color: transparent;
+  border-color: var(--color-border);
+  color: var(--color-ink);
+}
+.btn--ghost:hover:not(:disabled) {
+  background-color: var(--color-bg);
+}
+
+.btn--danger-ghost {
+  background-color: transparent;
+  border-color: var(--color-danger-bg);
+  color: var(--color-danger);
+}
+.btn--danger-ghost:hover:not(:disabled) {
+  background-color: var(--color-danger-bg);
+}
+
+.btn--block {
+  width: 100%;
+}
+
+/* Form elements */
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 18px;
+}
+
+.field label {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--color-ink);
+}
+
+.field .hint {
+  font-size: 0.78rem;
+  color: var(--color-ink-soft);
+  font-weight: 400;
+}
+
+.field input[type='text'],
+.field input[type='tel'],
+.field input[type='date'],
+.field textarea,
+.field select {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: 11px 12px;
+  background-color: var(--color-surface);
+  color: var(--color-ink);
+}
+
+.field input:focus,
+.field textarea:focus,
+.field select:focus {
+  outline: 2px solid var(--color-green);
+  outline-offset: 1px;
+}
+
+.field textarea {
+  resize: vertical;
+  min-height: 90px;
+  font-family: var(--font-body);
+}
+
+.field-error {
+  font-size: 0.8rem;
+  color: var(--color-danger);
+}
+
+.field.has-error input,
+.field.has-error textarea,
+.field.has-error select {
+  border-color: var(--color-danger);
+}
+
+/* Alerts / toast messages */
+.alert {
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+  font-size: 0.9rem;
+  margin-bottom: 16px;
+}
+
+.alert--success {
+  background-color: var(--color-found-bg);
+  color: var(--color-found);
+}
+
+.alert--error {
+  background-color: var(--color-danger-bg);
+  color: var(--color-danger);
+}
+
+/* Generic page helpers */
+.page {
+  flex: 1;
+  padding: 32px 0 56px;
+}
+
+.page-header {
+  margin-bottom: 24px;
+}
+
+.page-header h1 {
+  font-size: 1.6rem;
+  margin-bottom: 6px;
+}
+
+.page-header p {
+  color: var(--color-ink-soft);
+  font-size: 0.95rem;
+}
+
+.state-message {
+  text-align: center;
+  padding: 48px 16px;
+  color: var(--color-ink-soft);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-card);
+}
+
+.spinner {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 3px solid var(--color-border);
+  border-top-color: var(--color-green);
+  animation: spin 0.8s linear infinite;
+  display: inline-block;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
