@@ -3,7 +3,7 @@ dns.setServers(['8.8.8.8']);
 
 
 require('dotenv').config();
-console.log('URI:', process.env.MONGO_URI);
+
 
 
 
